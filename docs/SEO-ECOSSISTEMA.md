@@ -1,5 +1,7 @@
 # Ecossistema SEO unificado | Blog de Marketing Digital
 
+**Regra de redator unico:** Claude Blog escreve uma versao; SEO Machine decide e faz o QA final, mas nao reexecuta seu proprio escritor e seus agentes de otimizacao para o mesmo post. So usar os comandos legados do SEO Machine como fallback declarado quando Claude Blog nao estiver disponivel. Assim nao temos dois artigos nem duas notas independentes para a mesma pauta.
+
 Site: https://blogdemarketingdigital.com.br
 Atualizado: 02/12/2026.
 Objetivo: evitar pautas repetidas, usar dados reais e consolidar uma fila unica de correcoes.
