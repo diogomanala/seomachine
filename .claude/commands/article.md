@@ -1,5 +1,7 @@
 # Article Command
 
+> **Gate BMD obrigatorio:** se o destino e blogdemarketingdigital.com.br, executar `python scripts/seo_preflight.py --topic "<titulo>" --refresh` ANTES da pesquisa SERP. `EXISTS`: atualizar; `REVIEW`: checar intencao com GSC; `ERROR`: parar. Consultar `/seo-ecossistema` para Claude Blog editorial e Jev tecnico, sem GSC duplicado.
+
 A unified content creation pipeline that produces comprehensive, SEO-optimized articles through mandatory research, strategic planning, and section-by-section writing.
 
 ## Usage
