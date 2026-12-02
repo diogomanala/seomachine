@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+**Regra editorial adicional:** para o blog principal, **Claude Blog e o unico redator** quando disponivel; comandos legados `/article` e `/write` do SEO Machine nao rodam uma segunda escrita nem outra bateria de otimizacao concorrente. SEO Machine fica com coordenacao, gate e QA final. Se Claude Blog estiver indisponivel, usar escrita legada apenas como fallback identificado.
+
 ## Regras obrigatorias para o Blog de Marketing Digital
 
 Para `blogdemarketingdigital.com.br`, leia `config/seo-ecosystem.json` e `docs/SEO-ECOSSISTEMA.md`. Use o comando `/seo-ecossistema` como coordenador. **Antes de /research, /write, /article ou /publish-draft:** execute `python scripts/seo_preflight.py --topic "<titulo>" --refresh`. Se retornar `EXISTS`, atualizar URL existente; `REVIEW`, revisar intencao e GSC; `ERROR`, parar. `NEW` somente libera pesquisa, nao garante ausencia de canibalizacao.
