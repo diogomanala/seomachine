@@ -1,5 +1,7 @@
 # Publish Draft to WordPress
 
+> **EXCECAO OBRIGATORIA: blogdemarketingdigital.com.br** usa o plugin proprio **WP Auto Post** e **Rank Math**, NAO o publicador Python/Yoast descrito abaixo. Antes de publicar, executar `python scripts/seo_preflight.py --topic "<titulo>" --refresh`, revisar candidatos e preferir atualizar por post ID. Validar o endpoint real e a autenticacao do WP Auto Post instalado; se nao estiverem disponiveis, parar sem publicar. Nao presumir rota de API, nao usar WPVibe e nao criar rascunho duplicado. O fluxo abaixo e mantido apenas para outros WordPress com Yoast explicitamente configurados.
+
 Publishes a draft article from this project to WordPress as a Draft, with all SEO metadata auto-populated.
 
 ## Usage
