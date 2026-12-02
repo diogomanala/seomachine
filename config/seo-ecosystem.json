@@ -70,5 +70,7 @@
     "orchestrator": "diogomanala/seomachine",
     "serpbear_bridge": "diogomanala/ferramentas-studio",
     "bmd_performance_branch": "bmd-perf-20261027"
-  }
+  },
+  "single_writer": "claude-blog blog-write for blogdemarketingdigital.com.br; seomachine decides/validates only. If claude-blog is unavailable, use seomachine legacy writing as an explicitly labeled fallback, never run both.",
+  "single_audit": "jev-seo for technical crawl, Rank Math/BMD Core for remediation, no second full-site crawler from claude-blog."
 }
