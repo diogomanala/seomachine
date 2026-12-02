@@ -1,5 +1,11 @@
 # CLAUDE.md
 
+## Regras obrigatorias para o Blog de Marketing Digital
+
+Para `blogdemarketingdigital.com.br`, leia `config/seo-ecosystem.json` e `docs/SEO-ECOSSISTEMA.md`. Use o comando `/seo-ecossistema` como coordenador. **Antes de /research, /write, /article ou /publish-draft:** execute `python scripts/seo_preflight.py --topic "<titulo>" --refresh`. Se retornar `EXISTS`, atualizar URL existente; `REVIEW`, revisar intencao e GSC; `ERROR`, parar. `NEW` somente libera pesquisa, nao garante ausencia de canibalizacao.
+
+Papel unico de cada componente: GSC/SerpBear dados, Jev SEO auditoria tecnica, Claude Blog editorial, SEO Machine decisao, WP Auto Post publicacao, Rank Math + BMD Performance Core SEO no WordPress. **Nao usar WPVibe, GSC Wizard pago ou publicador legado Yoast neste site.** Nem publicar novo artigo sem verificar o acervo.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
