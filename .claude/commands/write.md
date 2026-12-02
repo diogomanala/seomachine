@@ -1,5 +1,7 @@
 # Write Command
 
+> **Gate BMD obrigatorio:** antes de escrever novo artigo sobre blogdemarketingdigital.com.br, executar `python scripts/seo_preflight.py --topic "<titulo>" --refresh`. Nunca duplicar URL em `EXISTS`, nem criar antes de revisar `REVIEW`; em `ERROR`, parar. Usar Claude Blog para fontes/factcheck/estilo, e WP Auto Post para publicar. Seguir `/seo-ecossistema`.
+
 Use this command to create comprehensive, SEO-optimized long-form blog content.
 
 ## Usage
