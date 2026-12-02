@@ -1,5 +1,7 @@
 # Article Command
 
+> **Redator unico BMD:** se Claude Blog estiver instalado, use apenas seu `blog-write` para o rascunho depois da pesquisa aprovada. Nao rodar em paralelo as quatro etapas de escrita deste comando, para nao produzir duas versoes ou duas filas. SEO Machine assume coordenacao, integridade e QA final.
+
 > **Gate BMD obrigatorio:** se o destino e blogdemarketingdigital.com.br, executar `python scripts/seo_preflight.py --topic "<titulo>" --refresh` ANTES da pesquisa SERP. `EXISTS`: atualizar; `REVIEW`: checar intencao com GSC; `ERROR`: parar. Consultar `/seo-ecossistema` para Claude Blog editorial e Jev tecnico, sem GSC duplicado.
 
 A unified content creation pipeline that produces comprehensive, SEO-optimized articles through mandatory research, strategic planning, and section-by-section writing.
