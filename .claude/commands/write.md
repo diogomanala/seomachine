@@ -1,5 +1,9 @@
 # Write Command
 
+> **Redator unico BMD:** apos aprovar o preflight, use o `blog-write` do Claude Blog. Nao execute os agentes escritores e otimizadores antigos do SEO Machine para gerar outro artigo sobre a mesma pauta. Este comando legado de escrita permanece aplicavel a outros sites ou como fallback declarado quando Claude Blog nao estiver disponivel.
+
+> **Gate BMD obrigatorio:** antes de escrever novo artigo sobre blogdemarketingdigital.com.br, executar `python scripts/seo_preflight.py --topic "<titulo>" --refresh`. Nunca duplicar URL em `EXISTS`, nem criar antes de revisar `REVIEW`; em `ERROR`, parar. Usar Claude Blog para fontes/factcheck/estilo, e WP Auto Post para publicar. Seguir `/seo-ecossistema`.
+
 Use this command to create comprehensive, SEO-optimized long-form blog content.
 
 ## Usage
