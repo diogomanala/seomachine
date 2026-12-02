@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "workspace": "SEO Machine",
+  "site": "https://blogdemarketingdigital.com.br",
+  "language": "pt-BR",
+  "owners": {
+    "search_performance": "Google Search Console via SerpBear Contabo (fonte de verdade)",
+    "rank_monitoring": "SerpBear self-hosted (6 termos, semanal)",
+    "wordpress_inventory": "WordPress REST público (somente leitura)",
+    "technical_audit": "jev-seo (crawl, indexação, schema, PageSpeed)",
+    "editorial_research": "claude-blog (fontes, conteúdo, estilo, GEO)",
+    "priority_and_decisions": "seomachine (fila única + bloqueio de conteúdo repetido)",
+    "publishing": "WP Auto Post, plugin próprio existente",
+    "site_technical_seo": "BMD Performance Core + Rank Math"
+  },
+  "guards": {
+    "never_use": [
+      "WPVibe pago",
+      "GSC Wizard pago",
+      "DataForSEO --full sem aprovação",
+      "canonical/noindex/redirect automático",
+      "novo publicador WordPress",
+      "GitHub Actions agendadas para SEO"
+    ],
+    "default_external_paid_calls": false,
+    "require_topic_preflight": true,
+    "require_primary_source_check": true,
+    "require_draft_review": true,
+    "do_not_publish_on_gate_error": true
+  },
+  "routines": {
+    "new_topic": [
+      "python scripts/seo_preflight.py --topic TITLE --refresh",
+      "comparar intenção e GSC das páginas semelhantes",
+      "usar claude-blog para pesquisa/fontes/estilo e GEO",
+      "revisão SEO Machine",
+      "publicar pelo WP Auto Post com Rank Math"
+    ],
+    "weekly": [
+      "consultar GSC via ponte existente [VPS-OPS]",
+      "conferir seis termos SERPBear",
+      "priorizar uma fila de ações"
+    ],
+    "monthly": [
+      "jev-seo técnico sem Jev pago e sem DataForSEO",
+      "corrigir achados comprovados, sem duplicar BMD Core"
+    ]
+  },
+  "jev_seo": {
+    "repo": "https://github.com/AgriciDaniel/jev-seo",
+    "mode": "--no-jev sem --full",
+    "sample_pages": 60,
+    "without_jev": "pontuação parcial; não interpretar ausência de avaliação como aprovação"
+  },
+  "claude_blog": {
+    "repo": "https://github.com/AgriciDaniel/claude-blog",
+    "modules": [
+      "blog-factcheck",
+      "blog-brand",
+      "blog-style",
+      "blog-write",
+      "blog-geo"
+    ],
+    "avoid_duplicate_modules": [
+      "blog-google/novo GSC",
+      "blog-taxonomy/novo publicador"
+    ]
+  },
+  "repos": {
+    "orchestrator": "diogomanala/seomachine",
+    "serpbear_bridge": "diogomanala/ferramentas-studio",
+    "bmd_performance_branch": "bmd-perf-20261027"
+  }
+}
