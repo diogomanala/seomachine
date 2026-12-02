@@ -43,7 +43,7 @@ foreach($items as $key=>$item){
  }
  $ext=($info[2]===IMAGETYPE_PNG?'png':($info[2]===IMAGETYPE_WEBP?'webp':'jpg'));
  $name='foto-real-logitech-'.$key.'-review-2027.'.$ext;
- $existing=get_posts(['post_type'=>'attachment','post_status'=>'inherit','posts_per_page'=>10,'s'=>'foto-real-logitech-'.$key.'-review-2027']);
+ $existing=get_posts(['post_type'=>'attachment','post_status'=>'inherit','posts_per_page'=>1,'meta_key'=>'_bmd_editorial_photo_origin_url','meta_value'=>$item['url']]);
  if($existing){$id=$existing[0]->ID;@unlink($tmp);}
  else {
   $upload=['name'=>$name,'tmp_name'=>$tmp];
@@ -124,9 +124,14 @@ foreach($media as $key=>$file){
 }
 $intro.='</div>';
 // Place product images immediately before product comparison table.
-$anchor='<h2 style="font-size:26px;line-height:1.28;font-weight:800;color:#172d40!important;-webkit-text-fill-color:#172d40!important;background:transparent;margin:36px 0 14px">Logitech C920s vs Brio 500: tabela comparativa</h2>';
-if(strpos($body,$anchor)===false){echo '{"result":"ERROR","step":"comparison_anchor_missing"}';exit(11);}
-$body=str_replace($anchor,$intro.$anchor,$body);
+// WordPress sanitizes HTML attributes; match the semantic h2 rather than exact markup.
+$count=0;
+$body=preg_replace('/(<h2\\b[^>]*>\\s*Logitech C920s vs Brio 500: tabela comparativa\\s*<\\/h2>)/iu',$intro.'$1',$body,1,$count);
+if(!$count){
+ $count=0;
+ $body=preg_replace('/(<h2\\b[^>]*>[^<]*tabela comparativa[^<]*<\\/h2>)/iu',$intro.'$1',$body,1,$count);
+}
+if(!$count){echo '{"result":"ERROR","step":"comparison_heading_not_found"}';exit(11);}
 $body=str_replace('COMPARATIVO 2026','COMPARATIVO 2027',$body);
 $body=str_replace('em 2026','em 2027',$body);
 $body=str_replace('Verificação editorial: 2 de dezembro de 2026','Verificação editorial: dezembro de 2026; guia de compras 2027',$body);
