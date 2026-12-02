@@ -12,7 +12,7 @@
 
 **Category**: Wordpress & Web
 
-**Status**: RASCUNHO PARA REVISÃO. Não publicar sem confirmar inventário WP e testar links.
+**Status**: PUBLICADO em 02/12/2026. WordPress #9298. URL: https://blogdemarketingdigital.com.br/lovable-nao-aparece-google-apos-migrar/
 
 ---
 
@@ -198,4 +198,4 @@ Se você ainda não sabe exatamente o que foi exportado, consulte nosso guia de 
 
 **Fontes verificadas em 02/12/2026:** [Lovable SEO e pesquisa por IA](https://docs.lovable.dev/features/seo-aeo.md), [upgrade para TanStack Start](https://docs.lovable.dev/features/upgrade-to-tanstack-start.md), [Google Search Central: JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Depurar páginas no Google](https://developers.google.com/search/help/debug).
 
-*Este é um guia de diagnóstico, não o relato de um teste de hospedagem executado neste artigo. Exemplos de URL e código são ilustrativos. Antes de publicar, conferir todos os links e a imagem destacada.*
+*Este é um guia de diagnóstico, não o relato de um teste de hospedagem executado neste artigo. Exemplos de URL e código são ilustrativos.*
