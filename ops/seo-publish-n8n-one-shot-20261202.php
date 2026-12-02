@@ -57,18 +57,38 @@ for($x=0;$x<1050;$x++){
 }
 $fonts=['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf','/usr/share/fonts/truetype/dejavu-sans-fonts/DejaVuSans-Bold.ttf','/usr/local/share/fonts/DejaVuSans-Bold.ttf'];
 $font='';foreach($fonts as $f)if(is_readable($f)){$font=$f;break;}
-if(!$font){imagedestroy($photo);imagedestroy($canvas);bmdn8n_fail($lock,'font_missing');}
 $white=imagecolorallocate($canvas,248,252,255);
 $teal=imagecolorallocate($canvas,85,238,226);
 $deep=imagecolorallocate($canvas,10,53,66);
-imagefilledrectangle($canvas,64,67,284,112,$teal);
-imagettftext($canvas,17,0,82,99,$deep,$font,'AUTOMACAO N8N');
-foreach(['WEBHOOK DO N8N','FUNCIONA NO TESTE,','MAS FALHA EM','PRODUCAO?'] as $i=>$line){
-  imagettftext($canvas,42,0,62,207+76*$i,$white,$font,$line);
+// A TrueType font is optional. Hostinger's PHP build may have GD WebP
+// without any readable TTF files. Render legible bitmap type at scale.
+function bmd_n8n_text($im,$str,$x,$y,$size,$col,$font){
+ if($font && function_exists('imagettftext')){
+   imagettftext($im,$size,0,$x,$y+$size,$col,$font,$str);return;
+ }
+ $fw=imagefontwidth(5);$fh=imagefontheight(5);
+ $tw=max(10,strlen($str)*$fw+4);$th=$fh+4;
+ $layer=imagecreatetruecolor($tw,$th);
+ imagealphablending($layer,false);
+ $transparent=imagecolorallocatealpha($layer,0,0,0,127);
+ imagefill($layer,0,0,$transparent);
+ imagesavealpha($layer,true);
+ $r=($col>>16)&255;$g=($col>>8)&255;$b=$col&255;
+ $ink=imagecolorallocate($layer,$r,$g,$b);
+ imagestring($layer,5,2,2,$str,$ink);
+ imagealphablending($im,true);
+ $scale=$size/15;
+ imagecopyresampled($im,$layer,$x,$y,0,0,(int)round($tw*$scale),(int)round($th*$scale),$tw,$th);
+ imagedestroy($layer);
 }
-imagefilledrectangle($canvas,64,527,492,580,$teal);
-imagettftext($canvas,20,0,83,564,$deep,$font,'9 VERIFICACOES PRATICAS');
-imagettftext($canvas,12,0,64,605,$white,$font,'BLOGDEMARKETINGDIGITAL.COM.BR');
+imagefilledrectangle($canvas,64,67,315,115,$teal);
+bmd_n8n_text($canvas,'AUTOMACAO N8N',82,76,22,$deep,$font);
+foreach(['WEBHOOK DO N8N','FUNCIONA NO TESTE,','MAS FALHA EM','PRODUCAO?'] as $i=>$line){
+ bmd_n8n_text($canvas,$line,62,155+80*$i,50,$white,$font);
+}
+imagefilledrectangle($canvas,64,527,532,585,$teal);
+bmd_n8n_text($canvas,'9 VERIFICACOES PRATICAS',83,539,26,$deep,$font);
+bmd_n8n_text($canvas,'BLOGDEMARKETINGDIGITAL.COM.BR',64,594,16,$white,$font);
 ob_start();imagewebp($canvas,null,85);$cover=ob_get_clean();
 imagedestroy($canvas);imagedestroy($photo);
 if(strlen($cover)<20000){bmdn8n_fail($lock,'cover_encoding');}
