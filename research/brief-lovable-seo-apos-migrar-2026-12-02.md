@@ -1,7 +1,7 @@
 # Brief editorial piloto | 02/12/2026
 
 ## Veredito
-**APROVAR PARA RASCUNHO, NÃO PUBLICAR AUTOMATICAMENTE.**
+**PUBLICADO EM 02/12/2026, WordPress #9298, após autorização do usuário.** URL: https://blogdemarketingdigital.com.br/lovable-nao-aparece-google-apos-migrar/
 
 Pauta: **Site do Lovable não aparece no Google após migrar? 7 testes**
 
@@ -12,7 +12,7 @@ Pauta: **Site do Lovable não aparece no Google após migrar? 7 testes**
 - Meta title: `Lovable não aparece no Google após migrar? 7 testes`.
 - Meta description: `Migrou um site do Lovable para Hostinger, Vercel ou Netlify e ele sumiu do Google? Confira HTML, sitemap, canonical e Search Console em 7 testes.`
 - Categoria sugerida: WordPress & Web / SEO.
-- Status: **piloto editorial, não publicado**.
+- Status: **publicado**; imagem destacada WordPress #9297, arquivo WebP de 1200 × 630. Rank Math configurado.
 
 ## Por que essa pauta
 1. Evidência de demanda no mercado: resultados específicos em português no Google publicados entre outubro e novembro de 2026, e dúvidas de usuários em comunidades Lovable. A SERP ampla sobre "Lovable não aparece no Google" já tem concorrentes especializados; por isso **não** usar uma pauta genérica.
@@ -64,7 +64,7 @@ Não prometer concorrência baixa: há páginas especializadas recentes. Apostar
 6. Links internos para exportação e problemas de deploy.
 
 ## Brief de imagem destacada
-Foto editorial realista, **1200x630**: notebook com navegador exibindo site genérico de criação web à esquerda e ferramentas de inspeção de desenvolvimento à direita; celular com Search Console conceitual ao lado. **Não** fabricar prints reais da Meta, do Google ou do Lovable; não usar logotipos falsos. Composição clean com área livre para headline, alto contraste, ALT descritivo, WebP preferencial. A imagem deve ser revisada visualmente e definida como destacada pelo WP Auto Post. Ainda não gerada nem publicada.
+Foto editorial realista, **1200x630**: notebook com navegador exibindo site genérico de criação web à esquerda e ferramentas de inspeção de desenvolvimento à direita; celular com Search Console conceitual ao lado. **Não** fabricar prints reais da Meta, do Google ou do Lovable; não usar logotipos falsos. Composição clean com área livre para headline, alto contraste, ALT descritivo, WebP preferencial. A imagem deve ser revisada visualmente e definida como destacada pelo WP Auto Post. Imagem destacada criada, importada e definida (WordPress #9297).
 
 ## Critérios de aprovação
 - Executar o gate completo contra o WordPress antes da publicação.
