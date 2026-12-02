@@ -1,5 +1,7 @@
 # Research Command
 
+> **Para blogdemarketingdigital.com.br:** antes de pesquisar nova pauta, rodar `python scripts/seo_preflight.py --topic "<titulo>" --refresh`; `EXISTS` significa revisar URL existente, `REVIEW` exige comparar GSC/intencao e `ERROR` bloqueia o fluxo. Consultar `/seo-ecossistema` e `config/seo-ecosystem.json`. GSC via ponte SerpBear; nao criar segundo coletor pago.
+
 Use this command to conduct comprehensive SEO keyword research and competitive analysis before writing new content.
 
 ## Usage
