@@ -1,5 +1,7 @@
 # /seo-ecossistema
 
+> **Regra de nao redundancia:** Claude Blog e o unico redator quando instalado. SEO Machine nao deve rodar outra geracao de artigo nem uma segunda revisao editorial completa; apenas coordena o gate, a decisao e a checagem final. Se Claude Blog nao estiver disponivel, o redator legado SEO Machine pode funcionar como fallback declarado, nunca em paralelo.
+
 Coordenador editorial e tecnico do blogdemarketingdigital.com.br, sem criar novo motor de SEO.
 
 ## Preflight obrigatorio
